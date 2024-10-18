@@ -10,7 +10,7 @@ import io.cucumber.junit.CucumberOptions;
 		features="src/test/resources/Features", 
 		glue= {"StepDefinitions"},
 		monochrome = true,
-		tags = "@InviteMember", // Use the tag of the test you want to run
+		tags = "@NewTrelloBoard", // Use the tag of the test you want to run
 		plugin = {"pretty", "junit:target/JUnitReports/report.xml",
 				"json:target/JSONReports/report.json",
 				"html:target/HtmlReports"})
